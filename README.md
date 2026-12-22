@@ -1,130 +1,91 @@
-<h1 align="center"><b>Hi, I'm Xhoni Dërvishi </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Hello!+I'm+a+Passionate+Developer;Computer+Science+Enthusiast;Full-Stack+Developer;Always+Learning+New+Things"></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A2980,100:26D0CE&height=200&section=header&text=Xhoni%20D%C3%ABrvishi&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Full-Stack%20Software%20Developer%20%C2%B7%20Tirana%2C%20Albania&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Xhoni Dërvishi, Full-Stack Software Developer" />
 
-<br>
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=PHP+%C2%B7+Laravel+%C2%B7+WordPress+%2F+WooCommerce;Vue+%2F+Nuxt+%C2%B7+React+%2F+TypeScript;Google+Cloud+Certified+Professional+Cloud+Developer;Fast+storefronts+and+reliable+integrations" alt="PHP, Laravel, WordPress/WooCommerce, Vue/Nuxt, React/TypeScript, Google Cloud" /></a>
 
-<picture><img src="./about_me.gif" width="50px"></picture> **About Me**
+<a href="https://www.linkedin.com/in/xhoni-d%C3%ABrvishi"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:xhoni.dervishi.dev@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.credly.com/badges/0c68039d-72f4-4980-ad9e-61394d00e1d6/public_url"><img src="https://img.shields.io/badge/Google_Cloud_Certified-Professional_Cloud_Developer-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" height="40" alt="Google Cloud Certified: Professional Cloud Developer" /></a>
 
-<picture> <img align="right" src="./programming.svg" width="250px"></picture>
-
-<br>
-
-- A passionate full-stack developer
-- Playing with new technologies in my spare time
-- Currently expanding my knowledge in web development and data science
-- Personal website [link](#)
-- I’m open to new opportunities and collaborations. Here's [my resume](#)
-
-<br><br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-
-<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"><b> Skills</b>
-<br>
-
-<p align="center">
-
-- **Languages**:
-
-    ![Python](https://img.shields.io/badge/Python%20-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
-    ![JavaScript](https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-    ![HTML5](https://img.shields.io/badge/HTML5%20-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-    ![CSS3](https://img.shields.io/badge/CSS%20-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-    ![Java](https://img.shields.io/badge/Java%20-%23007396.svg?style=for-the-badge&logo=java&logoColor=white)
-    ![PHP](https://img.shields.io/badge/PHP%20-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-
-<br>
-
-- **Frameworks & Libraries**:
-
-   ![Flask](https://img.shields.io/badge/Flask%20-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-   ![Django](https://img.shields.io/badge/Django%20-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-   ![React](https://img.shields.io/badge/React%20-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-   ![Spring](https://img.shields.io/badge/Spring%20-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-   ![Node.js](https://img.shields.io/badge/Node.js%20-%2343853D.svg?style=for-the-badge&logo=node.js&logoColor=white)
-   ![Express.js](https://img.shields.io/badge/Express.js%20-%23000000.svg?style=for-the-badge&logo=express&logoColor=white)
-   ![jQuery](https://img.shields.io/badge/jQuery%20-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
-   ![Spring Boot](https://img.shields.io/badge/Spring%20Boot%20-%236DB33F.svg?style=for-the-badge&logo=spring-boot&logoColor=white)
-   ![Bootstrap](https://img.shields.io/badge/Bootstrap%20-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-   ![Font Awesome](https://img.shields.io/badge/Font%20Awesome%20-%23339AF0.svg?style=for-the-badge&logo=font-awesome&logoColor=white)
-
-<br>
-
-- **Databases**:
-
-    ![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-    ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23336791.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-    ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-
-<br>
-
-- **Tools**:
-
-    ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-    ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-    ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-    ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-    ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
-
-</p>
-
------
-
-<br>
-
-<img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"><b> Projects </b>
-<br>
-
-### News Aggregator
-
-A web-based News App using Python, Flask, and NewsAPI to provide up-to-date news from various sources. Features include keyword search, viewing headlines, and reading full articles.
-
-- Developed using Python with Flask and NewsAPI.
-- User-friendly interface for searching news by keywords, viewing top headlines, and reading full articles.
-- Utilized Flask and NewsAPI for dynamic news updates.
-- Responsive layout using Bootstrap for all devices.
-- Integrated Font Awesome for visual enhancements.
-- [GitHub Repository](https://github.com/dervishixhoni/SoloProjectNewsApp)
-
-### Movie Recommendation
-
-A Flask-based web app for finding, watchlisting, and watching movie trailers using the TMDb API. Users can search for movies, add to their watchlist, and watch trailers.
-
-- Created using Flask and TMDb API.
-- Features keyword search, personalized watchlists, and trailer viewing.
-- Combined Flask, Bootstrap, and Font Awesome for a responsive interface.
-- Integrated TMDb API for real-time movie data.
-- Demonstrated functionality with detailed screenshots.
-- [GitHub Repository](https://github.com/dervishixhoni/GroupProject)
-
-<br>
-
------
-
-<br>
-
-<b> Let's Connect..! </b><img src="./handshake.gif" width="80">
-<br>
-<div align='left'>
-
-<ul>
-
-<li>
-<a href="www.linkedin.com/in/xhoni-dërvishi" target="_blank">
-<img src="https://img.shields.io/badge/linkedin: Xhoni Dërvishi-%2300acee.svg?color=405DE6&style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/>
-</a>
-</li>
-
-<br>
-
-<li>
-<a href="mailto:xhoni.dervishi.dev@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/gmail: Xhoni Dërvishi-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="mail" />
-</a>
-</li>
-
-</ul>
 </div>
+
+## 👋 About me
+
+<img align="right" src="./programming.svg" width="260" alt="" />
+
+Full-stack software developer with 2+ years of experience building e-commerce platforms. I specialize in PHP (WordPress/WooCommerce, Laravel) with Vue/Nuxt and React/TypeScript frontends, deployed on Google Cloud, and I focus on fast storefronts and reliable integrations.
+
+- 💼 Full Stack Software Developer at **NMC Soft** in Tirana
+- 🛒 Building WooCommerce and headless Nuxt stores for international retail brands
+- ☁️ Google Cloud Certified **Professional Cloud Developer**
+- 🎓 Bachelor in Computer Engineering from **Epoka University**
+
+<br clear="right" />
+
+## 🛠️ Tech stack
+
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=php,ts,js,py,java,html,css" alt="PHP, TypeScript, JavaScript, Python, Java, HTML, CSS" /><br><img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" /></td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=laravel,wordpress,nodejs,spring,flask,django" alt="Laravel, WordPress, Node.js, Spring Boot, Flask, Django" /><br><img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce" /> <img src="https://img.shields.io/badge/Magento_2-EE672F?style=flat-square" alt="Magento 2" /> <img src="https://img.shields.io/badge/Bedrock-525DDC?style=flat-square&logo=wordpress&logoColor=white" alt="Bedrock" /></td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=vue,nuxt,pinia,react,nextjs,tailwind" alt="Vue.js, Nuxt, Pinia, React, Next.js, Tailwind CSS" /><br><img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router" /> <img src="https://img.shields.io/badge/Ant_Design-0170FE?style=flat-square&logo=antdesign&logoColor=white" alt="Ant Design" /> <img src="https://img.shields.io/badge/Hyv%C3%A4-0A1E3C?style=flat-square" alt="Hyvä" /></td>
+</tr>
+<tr>
+<td><b>Data & search</b></td>
+<td><img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,firebase" alt="MySQL, PostgreSQL, SQLite, Firestore" /><br><img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" /> <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery" /> <img src="https://img.shields.io/badge/Meilisearch-FF5CAA?style=flat-square&logo=meilisearch&logoColor=white" alt="Meilisearch" /></td>
+</tr>
+<tr>
+<td><b>Cloud & DevOps</b></td>
+<td><img src="https://skillicons.dev/icons?i=gcp,firebase,docker,githubactions" alt="Google Cloud, Firebase, Docker, GitHub Actions" /><br><img src="https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Run" /> <img src="https://img.shields.io/badge/Cloud_Functions-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Functions" /> <img src="https://img.shields.io/badge/Cloud_SQL-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud SQL" /></td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,npm,vite" alt="Git, npm, Vite" /><br><img src="https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white" alt="Composer" /> <img src="https://img.shields.io/badge/PHPStan-1A3A5F?style=flat-square&logo=php&logoColor=white" alt="PHPStan" /> <img src="https://img.shields.io/badge/PHP_CS_Fixer-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP CS Fixer" /> <img src="https://img.shields.io/badge/Laravel_Pint-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Pint" /></td>
+</tr>
+</table>
+
+## 💼 Experience
+
+### Full Stack Software Developer · NMC Soft
+`Nov 2025 – Present` · Tirana, Albania
+
+- Develop WooCommerce stores for international retail brands (Prénatal, Toys Center, Bimbostore) on a Bedrock-based WordPress stack, delivering returns/RMA, order cancellation, gift card and checkout features
+- Built headless Nuxt 3 storefronts (Vue, TypeScript, Tailwind CSS) on WooCommerce with customer accounts, store pickup, multi-language support, geolocation-based pricing and SEO structured data
+- Develop Laravel modules integrating the stores with Microsoft Dynamics 365, product feeds, shipment tracking, coupon monitoring and stock updates
+- Built React/TypeScript back-office dashboards on Firebase for store reservations, order lookup and returns, plus a Next.js catalog builder backed by Firestore and Cloud Storage
+- Implemented Meilisearch product search and Python reporting jobs on BigQuery; deploy with Docker and GitHub Actions to Cloud Run and Cloud Functions
+
+### Full Stack Web Developer · ScandiWeb
+`Sep 2024 – Oct 2025` · Remote
+
+- Developed Magento 2 e-commerce solutions, building responsive frontends with React.js and Hyvä themes
+- Implemented frontend and backend features with complex business logic, collaborating with cross-functional teams on performance, code quality and security
+
+## 🏅 Certifications
+
+**[Google Cloud Certified – Professional Cloud Developer](https://www.credly.com/badges/0c68039d-72f4-4980-ad9e-61394d00e1d6/public_url)** · `Oct 2026`
+
+- **Deploying apps:** Cloud Run, Cloud Functions, Docker, Artifact Registry, CI/CD pipelines
+- **Data and security:** Cloud SQL, Firestore, BigQuery, Pub/Sub, Cloud Tasks, IAM, Secret Manager
+
+## 🚀 Projects
+
+| Project | Stack | What it does |
+|:--|:--|:--|
+| [**Movie Recommendation**](https://github.com/dervishixhoni/MovieAppSpring) | Java 21 · Spring Boot · MySQL | Spring Boot MVC app using the TMDb API for movie search and trailers, with Thymeleaf views, BCrypt auth, email verification and MySQL watchlists via Spring Data JPA |
+| [**News Aggregator**](https://github.com/dervishixhoni/SoloProjectNewsApp) | Python · Flask · Bootstrap | Flask app aggregating live NewsAPI headlines with keyword search and a responsive Bootstrap UI |
+
+## 🎓 Education
+
+- **Epoka University** · Bachelor in Computer Engineering · `2024`<br>
+  <sub>Courses include OOP, Data Structures, and Software Engineering using Python, Java and JavaScript</sub>
+- **Coding Dojo** · Full-Stack Developer Certificate · `2023`<br>
+  <sub>Accelerated full-stack training program in Python</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:26D0CE,100:1A2980&height=110&section=footer" width="100%" alt="" />
