@@ -26,7 +26,7 @@ Full-stack software developer with 2+ years of experience building e-commerce pl
 <table>
 <tr>
 <td><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=php,ts,js,py,java,html,css" alt="PHP, TypeScript, JavaScript, Python, Java, HTML, CSS" /><br><img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" /></td>
+<td><img src="https://skillicons.dev/icons?i=php,ts,js,py,java,go,html,css" alt="PHP, TypeScript, JavaScript, Python, Java, Go, HTML, CSS" /><br><img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" /></td>
 </tr>
 <tr>
 <td><b>Backend</b></td>
@@ -34,7 +34,7 @@ Full-stack software developer with 2+ years of experience building e-commerce pl
 </tr>
 <tr>
 <td><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=vue,nuxt,pinia,react,nextjs,tailwind" alt="Vue.js, Nuxt, Pinia, React, Next.js, Tailwind CSS" /><br><img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router" /> <img src="https://img.shields.io/badge/Ant_Design-0170FE?style=flat-square&logo=antdesign&logoColor=white" alt="Ant Design" /> <img src="https://img.shields.io/badge/Hyv%C3%A4-0A1E3C?style=flat-square" alt="Hyvä" /></td>
+<td><img src="https://skillicons.dev/icons?i=vue,nuxt,pinia,react,nextjs,tailwind,gtk" alt="Vue.js, Nuxt, Pinia, React, Next.js, Tailwind CSS, GTK" /><br><img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router" /> <img src="https://img.shields.io/badge/Ant_Design-0170FE?style=flat-square&logo=antdesign&logoColor=white" alt="Ant Design" /> <img src="https://img.shields.io/badge/Hyv%C3%A4-0A1E3C?style=flat-square" alt="Hyvä" /></td>
 </tr>
 <tr>
 <td><b>Data & search</b></td>
@@ -46,7 +46,7 @@ Full-stack software developer with 2+ years of experience building e-commerce pl
 </tr>
 <tr>
 <td><b>Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,npm,vite" alt="Git, npm, Vite" /><br><img src="https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white" alt="Composer" /> <img src="https://img.shields.io/badge/PHPStan-1A3A5F?style=flat-square&logo=php&logoColor=white" alt="PHPStan" /> <img src="https://img.shields.io/badge/PHP_CS_Fixer-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP CS Fixer" /> <img src="https://img.shields.io/badge/Laravel_Pint-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Pint" /></td>
+<td><img src="https://skillicons.dev/icons?i=git,npm,vite,linux" alt="Git, npm, Vite, Linux" /><br><img src="https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white" alt="Composer" /> <img src="https://img.shields.io/badge/PHPStan-1A3A5F?style=flat-square&logo=php&logoColor=white" alt="PHPStan" /> <img src="https://img.shields.io/badge/PHP_CS_Fixer-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP CS Fixer" /> <img src="https://img.shields.io/badge/Laravel_Pint-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Pint" /></td>
 </tr>
 </table>
 
@@ -78,6 +78,9 @@ Full-stack software developer with 2+ years of experience building e-commerce pl
 
 | Project | Stack | What it does |
 |:--|:--|:--|
+| [**VeloTrace**](https://github.com/dervishixhoni/VeloTrace) | React 19 · TypeScript · Node/Express · Cloud Run | Cycling route builder and Google Maps-to-GPX converter with elevation profiles from several DEM sources, climb detection, grade smoothing and Google Drive route storage |
+| [**PREYON Silent Claw TKL**](https://github.com/dervishixhoni/PreyonSilentClawTKL) | Go · GTK 4 · libadwaita | Linux CLI and GTK app for a keyboard whose vendor ships only Windows software, built on a reverse-engineered protocol over USB and the 2.4 GHz dongle: lighting, settings, clock sync and screen uploads, shipped through a signed pacman repository |
+| [**Lenovo Y Gaming Mouse**](https://github.com/dervishixhoni/LenovoYGamingMouse) | Go · GTK 4 · libadwaita | Linux CLI and GTK app for the Lenovo Y Gaming mouse over hidraw: polling rate, DPI stages, LED effects and live DPI-button sync, shipped through a signed pacman repository |
 | [**Movie Recommendation**](https://github.com/dervishixhoni/MovieAppSpring) | Java 21 · Spring Boot · MySQL | Spring Boot MVC app using the TMDb API for movie search and trailers, with Thymeleaf views, BCrypt auth, email verification and MySQL watchlists via Spring Data JPA |
 | [**News Aggregator**](https://github.com/dervishixhoni/SoloProjectNewsApp) | Python · Flask · Bootstrap | Flask app aggregating live NewsAPI headlines with keyword search and a responsive Bootstrap UI |
 
